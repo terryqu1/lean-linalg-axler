@@ -41,7 +41,6 @@ Technical Targets:
 Formalize matrix multiplication as a linear map composition (Axler Chapter 3.C).
 
 Analyze untranslated NPU whitepapers (Huawei/Biren) to identify specific matrix-op bottlenecks.
-+1
 
 
 Milestone: Draft a "Verifiable Kernel" outline that maps Lean 4 matrix logic to physical GPU tiling strategies.
@@ -49,4 +48,4 @@ Milestone: Draft a "Verifiable Kernel" outline that maps Lean 4 matrix logic to 
 
 Institutional Context
 This work is supported by a Summer 2026 Research Fellowship ($7,000 stipend) and is part of a long-term plan to achieve near-native fluency (ILR 4+) in Mandarin for technical sourcing and hardware verification.
-+1
+
