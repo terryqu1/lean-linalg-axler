@@ -1,0 +1,52 @@
+Project: Formalizing Linear Algebra (Lean 4)
+Macrocycle 1: Foundations & Functional Verification
+
+This repository contains the ongoing formalization of  Axler’s Linear Algebra Done Right using the Lean 4 theorem prover. The objective is to establish a verified mathematical foundation that bridges theoretical vector space logic with hardware-level matrix-multiplication kernels.
+
+Operational Strategy
+This macrocycle is structured into three 4-week mesocycles designed to move from syntax onboarding to independent lemma verification.
+
+Mesocycle I: Syntax Onboarding & Tactic Mastery (Weeks 1–4)
+
+Goal: Establish a "Zero-Friction" interface with the Lean 4 compiler.
+
+Technical Targets:
+
+Master fundamental tactics: intro, apply, rw, exact, and cases.
+
+Navigate the goal state for basic propositional logic and natural number induction.
+
+
+Milestone: Complete the Natural Number Game and formalize Chapter 1.A (Vector Spaces) definitions.
+
+Mesocycle II: Linear Maps & Formal Proofs (Weeks 5–8)
+
+Goal: Formalize the core theorems of finite-dimensional vector spaces.
+
+Technical Targets:
+
+Verify lemmas regarding span, linear independence, and bases (Axler Chapter 2).
+
+Implement formal proofs for the Rank-Nullity Theorem (Fundamental Theorem of Linear Maps).
+
+
+Milestone: Generate machine-checked proofs for the Existence of Bases in finite-dimensional spaces.
+
+Mesocycle III: Matrix Operations & Hardware Mapping (Weeks 9–12)
+
+Goal: Bridge formal logic with NPU (Neural Processing Unit) architectural constraints.
+
+Technical Targets:
+
+Formalize matrix multiplication as a linear map composition (Axler Chapter 3.C).
+
+Analyze untranslated NPU whitepapers (Huawei/Biren) to identify specific matrix-op bottlenecks.
++1
+
+
+Milestone: Draft a "Verifiable Kernel" outline that maps Lean 4 matrix logic to physical GPU tiling strategies.
+
+
+Institutional Context
+This work is supported by a Summer 2026 Research Fellowship ($7,000 stipend) and is part of a long-term plan to achieve near-native fluency (ILR 4+) in Mandarin for technical sourcing and hardware verification.
++1
